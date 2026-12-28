@@ -11,7 +11,7 @@
 - [Researcher Pro](https://newscience.ac/pricing): every list whole as a file, and an email the same day an FDA or trial date moves. Free for 21 days without a card, then $49 a month
 - [CSV of the newest 25](biotech-ipos-newest.csv): price, shares, amount, lock-up end and the sentence behind each. The file of all is on [the page of the list](https://newscience.ac/biotech-ipos)
 
-As of December 27, 2026. The amount is price times the shares the company sold, before costs and without the shares its banks could add. The end of a lock-up is the day of the prospectus plus the days it names; the banks can let someone sell sooner. Not here: companies that came by a merger, a split-off or a direct listing, shell companies and makers of devices.
+As of December 28, 2026. The amount is price times the shares the company sold, before costs and without the shares its banks could add. The end of a lock-up is the day of the prospectus plus the days it names; the banks can let someone sell sooner. Not here: companies that came by a merger, a split-off or a direct listing, shell companies and makers of devices.
 
 ## Who has filed and not sold shares yet
 
