@@ -12,9 +12,9 @@
 - [Researcher Pro](https://newscience.ac/pricing): every list whole as a file, and an email the same day an FDA or trial date moves. Free for 21 days without a card, then $49 a month
 - [Download the newest 25 IPOs](biotech-ipos-newest.csv) with prices, returns, lock-ups and source quotations. [Get the full file](https://newscience.ac/biotech-ipos#ipo-pro).
 
-Closing prices run through November 27, 2026. The last available date varies by company. Returns are the change divided by the initial price, in percent, before fees and dividends. Each row gives the price dates and sources. XBI is the biotech fund. The fund comparison starts near the prospectus date. Blank fields mean a price was unavailable.
+Closing prices run through December 11, 2026. The last available date varies by company. Returns are the change divided by the initial price, in percent, before fees and dividends. Each row gives the price dates and sources. XBI is the biotech fund. The fund comparison starts near the prospectus date. Blank fields mean a price was unavailable.
 
-As of December 28, 2026. The amount is price times the shares the company sold, before costs and without the shares its banks could add. The end of a lock-up is the day of the prospectus plus the days it names; the banks can let someone sell sooner. Not here: companies that came by a merger, a split-off or a direct listing, shell companies and makers of devices.
+As of January 1, 2027. The amount is price times the shares the company sold, before costs and without the shares its banks could add. The end of a lock-up is the day of the prospectus plus the days it names; the banks can let someone sell sooner. Not here: companies that came by a merger, a split-off or a direct listing, shell companies and makers of devices.
 
 ## Who has filed and not sold shares yet
 
